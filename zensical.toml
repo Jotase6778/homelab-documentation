@@ -1,0 +1,11 @@
+[project]
+site_name = "My Homelab"
+site_description = "Homelab documentation and technical portfolio"
+repo_url = "https://github.com/Jotase6778/homelab-documentation"
+
+[project.theme]
+variant = "modern"
+features = [
+  "content.action.edit",
+  "content.action.view",
+]
